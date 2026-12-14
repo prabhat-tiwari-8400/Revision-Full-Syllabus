@@ -118,60 +118,6 @@ text = "  I am learning python for AI  "
 7. print(text.endswith("AI")):- means print the text that ends with word AI.
    expected output :- False , because here it ends with space
 8. print(len(text)):- It calculate the length of string means(total alphabates + whitespace + character including comma and full stop or slash)
-
-# f-String :- 
-used to make dynamic output
-example :- model = "YOLOv11"
-           accuracy = 95.5
-           print(f"Model:{model}, Accuracy:{accuracy})
-
-   Expected Output :- Model: YOLOv11, Accuracy: 95.5
-
-Use Cases :- for logging, API message and AI models outputs
-
-# KeyWords :-
-They are reserved words in python menas -> They have fix meaning in python 
-A keywords can not be used as identifiers 
-example :- False, True, in, while, from, return, break, await, global, def, case, yield, lambda, if , else, elif, or, not, None, del, as......etc.
-
-# Comments :-
-Starting with '#'
-Highlight with basically Green Colour
-These lines were basically for uman read to understood the line of code not for machine to execute
-For multiline Comments we use triple quotes ('''    ''')
-
-# Style Guide :-
-Help to assign the name of different identifier so that easily can be understood
-
-1. Snake Case :- using underscore between words such as :- total_price
-2. Camel Case :- first small letter of word and other is capital such as :- totalPrice
-3. Pascal Case :- First letter should be capital of all words such as :- TotalPrice
-
-Python Follows Basically Snake Case
-
-# Difference between Deep copy and Shallow copy :-
-1. Shallow Copy :- 
-It is normal process of copying 
-It does not copying the nested 
-example :- a = [1,2,3,4,5]
-           b = a.copy()
-           print(b)                   // [1,2,3,4,5]
-
-      but 
-
-           a = [[1,2],[2,3],[4,6]]
-           b = a.copy()
-           b[1].append(10)
-           print(a)                       //[[1,2],[2,3,10],[4,6]]  Here also appended in a because a is not 
-           print(b)                       //[[1,2],[2,3,10],[4,6]]  idependent just array is copied not nested copied
-
-2. Deep Copy :- 
-I copies al the elements as well as inside of nested loops also
-example :- a = [[1,2],[2,3],[4,6]]
-           b = copy.deepcopy(a)
-           b[1].append(10)
-           print(a)  // [[1,2],[2,3],[4,6]]     Here a is not changes only changes occur in b means b is now 
-           print(b)  // [[1,2],[2,3,10],[4,6]]   totally independent of a. Any changes in b doesn't affect a. 
  
 
 
