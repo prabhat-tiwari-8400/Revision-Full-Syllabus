@@ -1,0 +1,1 @@
+#Create a model configuration dictionary. Print the datatype of All the values and show trained = True

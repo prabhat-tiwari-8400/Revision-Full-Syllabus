@@ -1,0 +1,1 @@
+# Create two example of (==) and (is). Explain the reason of output
