@@ -167,7 +167,8 @@ example :- a = [1,2,3,4,5]
 
 2. Deep Copy :- 
 I copies al the elements as well as inside of nested loops also
-example :- a = [[1,2],[2,3],[4,6]]
+example :- 
+           a = [[1,2],[2,3],[4,6]]
            b = copy.deepcopy(a)
            b[1].append(10)
            print(a)  // [[1,2],[2,3],[4,6]]     Here a is not changes only changes occur in b means b is now 
