@@ -23,6 +23,10 @@ import copy
 
 c = copy.deepcopy(a)
 c[0].append(12)
+
+# Here changes in c does not affect a because in deep copy the object or element inside the nested loop also copied
+# so now c is totally indpendent of a inside nested elements were also. So they both wee refering to different means
+# their own list of objects.
 print(a)
 print(c)
 
